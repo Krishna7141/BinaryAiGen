@@ -1,0 +1,13 @@
+using System;
+using System.Web.UI;
+
+namespace BinaryAiGen
+{
+    public partial class Portfolio : Page
+    {
+        protected void Page_Load(object sender, EventArgs e)
+        {
+
+        }
+    }
+}
